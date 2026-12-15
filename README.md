@@ -1,3 +1,3 @@
 # new project
-this project was created from local repository
+this project was created local repository.
 
